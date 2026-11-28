@@ -186,6 +186,13 @@ const SFX = {
     }
     return b;
   },
+  blender: () => {
+    // liquidificador: zumbido grave + ruído em ~1,6 s
+    const b = empty(1.6);
+    addTone(b, 0, 1.6, 95, 0.3, 'square');
+    for (let i = 0; i < 16; i++) addNoise(b, i * 0.1, 0.12, 0.35, 300 + i);
+    return b;
+  },
   applause: () => {
     // palmas: muitos estalos curtos de ruído espalhados em ~2 s
     const b = empty(2.2);

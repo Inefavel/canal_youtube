@@ -1,0 +1,108 @@
+{
+  "episode": "ep40",
+  "title": "Retrospectiva",
+  "tail": 3.2,
+  "music": {
+    "id": "ep40-bg",
+    "bpm": 110,
+    "volume": 0.13
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "app",
+      "text": "Sua retrospectiva do ano chegou!",
+      "start": 0.15,
+      "offscreen": true
+    },
+    {
+      "id": "l2",
+      "speaker": "app",
+      "text": "Tempo esperando: trezentas horas. Entregas, filas e atualizações.",
+      "gap": 0.4,
+      "offscreen": true
+    },
+    {
+      "id": "l3",
+      "speaker": "bolota",
+      "text": "TREZENTAS HORAS?!",
+      "gap": 0.2,
+      "tts": "Trezentas horas?!"
+    },
+    {
+      "id": "l4",
+      "speaker": "app",
+      "text": "Áudio mais ouvido: Palito, sete minutos e quarenta e três.",
+      "gap": 0.5,
+      "offscreen": true
+    },
+    {
+      "id": "l5",
+      "speaker": "palito",
+      "text": "Eu sou o seu artista favorito!",
+      "gap": 0.4
+    },
+    {
+      "id": "l6",
+      "speaker": "bolota",
+      "text": "...Eu odeio retrospectiva.",
+      "gap": 0.8
+    }
+  ],
+  "sfx": [
+    {
+      "id": "s0",
+      "type": "ding",
+      "at": 0.0
+    },
+    {
+      "id": "s1",
+      "type": "pop",
+      "line": "l2",
+      "edge": "start",
+      "offset": 0.8
+    },
+    {
+      "id": "s2",
+      "type": "pop",
+      "line": "l2",
+      "edge": "start",
+      "offset": 2.2
+    },
+    {
+      "id": "s3",
+      "type": "boing",
+      "line": "l3",
+      "edge": "start",
+      "offset": 0.0
+    },
+    {
+      "id": "s4",
+      "type": "ding",
+      "line": "l4",
+      "edge": "start",
+      "offset": -0.2
+    },
+    {
+      "id": "s5",
+      "type": "whoosh",
+      "line": "l5",
+      "edge": "start",
+      "offset": -0.6
+    },
+    {
+      "id": "s6",
+      "type": "boing",
+      "line": "l6",
+      "edge": "start",
+      "offset": -0.5
+    },
+    {
+      "id": "s7",
+      "type": "pop",
+      "line": "l6",
+      "edge": "end",
+      "offset": 0.3
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "episode": "ep38",
+  "title": "Recalculando Rota",
+  "tail": 3.2,
+  "music": {
+    "id": "ep38-bg",
+    "bpm": 102,
+    "volume": 0.13
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "gps",
+      "text": "Recalculando rota.",
+      "start": 0.15,
+      "offscreen": true
+    },
+    {
+      "id": "l2",
+      "speaker": "bolota",
+      "text": "DE NOVO?! É A DÉCIMA VEZ!",
+      "gap": 0.2,
+      "tts": "De novo?! É a décima vez!"
+    },
+    {
+      "id": "l3",
+      "speaker": "gps",
+      "text": "Vire à direita.",
+      "gap": 0.4,
+      "offscreen": true
+    },
+    {
+      "id": "l4",
+      "speaker": "bolota",
+      "text": "Direita, direita, direita... É a mesma rua!",
+      "gap": 0.3
+    },
+    {
+      "id": "l5",
+      "speaker": "gps",
+      "text": "Você chegou ao seu ponto de partida.",
+      "gap": 0.6,
+      "offscreen": true
+    },
+    {
+      "id": "l6",
+      "speaker": "palito",
+      "text": "Oi, Bolota! Vim a pé. Cheguei faz uma hora!",
+      "gap": 0.6
+    },
+    {
+      "id": "l7",
+      "speaker": "bolota",
+      "text": "...Eu odeio GPS.",
+      "gap": 0.8
+    }
+  ],
+  "sfx": [
+    {
+      "id": "s0",
+      "type": "beep",
+      "at": 0.0
+    },
+    {
+      "id": "s1",
+      "type": "beep",
+      "line": "l3",
+      "edge": "start",
+      "offset": -0.3
+    },
+    {
+      "id": "s2",
+      "type": "whoosh",
+      "line": "l4",
+      "edge": "start",
+      "offset": 0.5
+    },
+    {
+      "id": "s3",
+      "type": "ding",
+      "line": "l5",
+      "edge": "start",
+      "offset": -0.2
+    },
+    {
+      "id": "s4",
+      "type": "whoosh",
+      "line": "l6",
+      "edge": "start",
+      "offset": -0.5
+    },
+    {
+      "id": "s5",
+      "type": "boing",
+      "line": "l7",
+      "edge": "start",
+      "offset": -0.5
+    },
+    {
+      "id": "s6",
+      "type": "pop",
+      "line": "l7",
+      "edge": "end",
+      "offset": 0.3
+    }
+  ]
+}

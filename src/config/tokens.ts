@@ -76,6 +76,14 @@ export const COLORS = {
   busWall: '#F1F2F6',
   busSeat: '#2E86DE',
 
+  // Cenário (padaria)
+  bakeryWall: '#FFF4E0',
+  bakeryStripe: '#FCE8C8',
+  bread: '#E1A95F',
+
+  // Cenário (carro)
+  carInterior: '#3D3D4E',
+
   // Props (computador)
   monitor: '#2F3542',
   screenBg: '#F5F7FB',

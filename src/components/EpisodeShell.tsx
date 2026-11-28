@@ -90,6 +90,8 @@ export const SPEAKERS = {
     painel: COLORS.clockDigits,
     app: '#57606F',
     entregador: '#57606F',
+    gps: COLORS.bankBlue,
+    vo: '#C56CF0',
   } as Record<string, string>,
   names: {
     bolota: 'BOLOTA',
@@ -101,5 +103,7 @@ export const SPEAKERS = {
     painel: 'PAINEL',
     app: 'APP',
     entregador: 'ENTREGADOR',
+    gps: 'GPS',
+    vo: 'VÓ',
   } as Record<string, string>,
 };

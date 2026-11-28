@@ -1,0 +1,91 @@
+{
+  "episode": "ep34",
+  "title": "Liquidificador às 6h",
+  "tail": 3.2,
+  "music": {
+    "id": "ep34-bg",
+    "bpm": 106,
+    "volume": 0.13
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "bolota",
+      "text": "SEIS DA MANHÃ?! DE NOVO?!",
+      "tts": "Seis da manhã?! De novo?!",
+      "start": 0.15
+    },
+    {
+      "id": "l2",
+      "speaker": "palito",
+      "text": "Bom dia! Vitamina fit, quer?",
+      "gap": 0.4
+    },
+    {
+      "id": "l3",
+      "speaker": "bolota",
+      "text": "Eu escondi o liquidificador ontem.",
+      "gap": 0.4
+    },
+    {
+      "id": "l4",
+      "speaker": "palito",
+      "text": "Eu sei! Tô batendo no garfo.",
+      "gap": 0.4
+    },
+    {
+      "id": "l5",
+      "speaker": "bolota",
+      "text": "NO GARFO?!",
+      "gap": 0.2,
+      "tts": "No garfo?!"
+    },
+    {
+      "id": "l6",
+      "speaker": "palito",
+      "text": "Demora uma hora. Por isso acordei às cinco!",
+      "gap": 0.3
+    },
+    {
+      "id": "l7",
+      "speaker": "bolota",
+      "text": "...Eu odeio vitamina.",
+      "gap": 0.8
+    }
+  ],
+  "sfx": [
+    {
+      "id": "s0",
+      "type": "blender",
+      "at": 0.0
+    },
+    {
+      "id": "s1",
+      "type": "blender",
+      "line": "l4",
+      "edge": "end",
+      "offset": 0.1
+    },
+    {
+      "id": "s2",
+      "type": "boing",
+      "line": "l5",
+      "edge": "start",
+      "offset": 0.0
+    },
+    {
+      "id": "s3",
+      "type": "boing",
+      "line": "l7",
+      "edge": "start",
+      "offset": -0.5
+    },
+    {
+      "id": "s4",
+      "type": "pop",
+      "line": "l7",
+      "edge": "end",
+      "offset": 0.3
+    }
+  ]
+}

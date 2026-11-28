@@ -86,6 +86,16 @@ docs/            biblia-do-canal.md
 | 28 | Áudio no Viva-Voz (T3) | Ônibus |
 | 29 | Seguro do Celular (T3) | Escritório |
 | 30 | Fim de Ano (T3, final) | Quarto |
+| 31 | Ano Novo, Vida Nova (T4) | Quarto |
+| 32 | Código de Verificação (T4) | Escritório |
+| 33 | Assinaturas Esquecidas (T4) | Escritório |
+| 34 | Liquidificador às 6h (T4) | Cozinha |
+| 35 | Fila do Pão (T4) | Padaria |
+| 36 | Videochamada da Família (T4) | Escritório |
+| 37 | Dieta da Segunda (T4) | Cozinha |
+| 38 | Recalculando Rota (T4) | Carro |
+| 39 | Manual de Montagem (T4) | Quarto |
+| 40 | Retrospectiva (T4, final) | Quarto |
 
 ## Vozes (ElevenLabs)
 As falas são geradas pela API da ElevenLabs com **tempo por caractere**, que alimenta o lip-sync e as legendas palavra a palavra.

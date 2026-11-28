@@ -1,0 +1,106 @@
+{
+  "episode": "ep36",
+  "title": "Videochamada da Família",
+  "tail": 3.2,
+  "music": {
+    "id": "ep36-bg",
+    "bpm": 96,
+    "volume": 0.13
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "vo",
+      "text": "Alô? Alô? Tá me ouvindo?",
+      "start": 0.15,
+      "offscreen": true
+    },
+    {
+      "id": "l2",
+      "speaker": "bolota",
+      "text": "Vó, a câmera tá no teto!",
+      "gap": 0.3
+    },
+    {
+      "id": "l3",
+      "speaker": "vo",
+      "text": "E agora?",
+      "gap": 0.4,
+      "offscreen": true
+    },
+    {
+      "id": "l4",
+      "speaker": "bolota",
+      "text": "Agora é o seu dedo. Tira o dedo, vó!",
+      "gap": 0.3
+    },
+    {
+      "id": "l5",
+      "speaker": "palito",
+      "text": "Bolota, ela tá no mudo faz dez minutos.",
+      "gap": 0.6
+    },
+    {
+      "id": "l6",
+      "speaker": "vo",
+      "text": "Pronto! Ah, era só pra dar tchau. Beijo!",
+      "gap": 0.6,
+      "offscreen": true
+    },
+    {
+      "id": "l7",
+      "speaker": "bolota",
+      "text": "...Eu odeio videochamada.",
+      "gap": 0.8
+    }
+  ],
+  "sfx": [
+    {
+      "id": "s0",
+      "type": "beep",
+      "at": 0.0
+    },
+    {
+      "id": "s1",
+      "type": "pop",
+      "line": "l3",
+      "edge": "start",
+      "offset": -0.2
+    },
+    {
+      "id": "s2",
+      "type": "whoosh",
+      "line": "l5",
+      "edge": "start",
+      "offset": -0.6
+    },
+    {
+      "id": "s3",
+      "type": "ding",
+      "line": "l6",
+      "edge": "start",
+      "offset": -0.2
+    },
+    {
+      "id": "s4",
+      "type": "boing",
+      "line": "l6",
+      "edge": "end",
+      "offset": 0.1
+    },
+    {
+      "id": "s5",
+      "type": "boing",
+      "line": "l7",
+      "edge": "start",
+      "offset": -0.5
+    },
+    {
+      "id": "s6",
+      "type": "pop",
+      "line": "l7",
+      "edge": "end",
+      "offset": 0.3
+    }
+  ]
+}

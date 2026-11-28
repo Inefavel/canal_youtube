@@ -31,6 +31,16 @@ import {Episode27, TIMELINE as EP27} from './episodes/ep27-autoatendimento/Episo
 import {Episode28, TIMELINE as EP28} from './episodes/ep28-viva-voz/Episode28';
 import {Episode29, TIMELINE as EP29} from './episodes/ep29-seguro/Episode29';
 import {Episode30, TIMELINE as EP30} from './episodes/ep30-fim-de-ano/Episode30';
+import {Episode31, TIMELINE as EP31} from './episodes/ep31-ano-novo/Episode31';
+import {Episode32, TIMELINE as EP32} from './episodes/ep32-codigo/Episode32';
+import {Episode33, TIMELINE as EP33} from './episodes/ep33-assinaturas/Episode33';
+import {Episode34, TIMELINE as EP34} from './episodes/ep34-liquidificador/Episode34';
+import {Episode35, TIMELINE as EP35} from './episodes/ep35-fila-pao/Episode35';
+import {Episode36, TIMELINE as EP36} from './episodes/ep36-videochamada/Episode36';
+import {Episode37, TIMELINE as EP37} from './episodes/ep37-dieta/Episode37';
+import {Episode38, TIMELINE as EP38} from './episodes/ep38-gps/Episode38';
+import {Episode39, TIMELINE as EP39} from './episodes/ep39-montagem/Episode39';
+import {Episode40, TIMELINE as EP40} from './episodes/ep40-retrospectiva/Episode40';
 import {BANNER, ChannelBanner} from './branding/ChannelBanner';
 import {PROFILE, ProfilePicture} from './branding/ProfilePicture';
 import {PROMO, PromoPost} from './branding/PromoPost';
@@ -120,6 +130,26 @@ export const RemotionRoot: React.FC = () => (
     <Still id="Ep29Thumb" component={Episode29} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
     <Composition id="Ep30FimDeAno" component={Episode30} durationInFrames={EP30.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
     <Still id="Ep30Thumb" component={Episode30} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep31AnoNovo" component={Episode31} durationInFrames={EP31.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Still id="Ep31Thumb" component={Episode31} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep32Codigo" component={Episode32} durationInFrames={EP32.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Still id="Ep32Thumb" component={Episode32} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep33Assinaturas" component={Episode33} durationInFrames={EP33.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Still id="Ep33Thumb" component={Episode33} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep34Liquidificador" component={Episode34} durationInFrames={EP34.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Still id="Ep34Thumb" component={Episode34} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep35FilaPao" component={Episode35} durationInFrames={EP35.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Still id="Ep35Thumb" component={Episode35} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep36Videochamada" component={Episode36} durationInFrames={EP36.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Still id="Ep36Thumb" component={Episode36} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep37Dieta" component={Episode37} durationInFrames={EP37.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Still id="Ep37Thumb" component={Episode37} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep38Gps" component={Episode38} durationInFrames={EP38.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Still id="Ep38Thumb" component={Episode38} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep39Montagem" component={Episode39} durationInFrames={EP39.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Still id="Ep39Thumb" component={Episode39} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep40Retrospectiva" component={Episode40} durationInFrames={EP40.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Still id="Ep40Thumb" component={Episode40} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
     <Still id="ProfilePicture" component={ProfilePicture} width={PROFILE.width} height={PROFILE.height} />
     <Still id="PromoPost" component={PromoPost} width={PROMO.width} height={PROMO.height} />
     {FOLLOW_POSTS.map((_, i) => (
