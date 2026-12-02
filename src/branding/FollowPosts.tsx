@@ -135,13 +135,13 @@ export const FOLLOW_POSTS: FollowPostSpec[] = [
   {
     bg: '#9AD8FF',
     dots: '#7CC4F0',
-    headline: ['30 EPISÓDIOS', 'E CONTANDO'],
+    headline: ['+15 EPISÓDIOS', 'PRA MARATONAR'],
     sub: 'maratona completa no YouTube',
     bolota: {expression: 'shocked', leftArm: 160, rightArm: 160},
     palito: {expression: 'happy', leftArm: 150},
     bubbles: [{side: 'bolota', text: 'Tudo isso de drama?!'}, {side: 'palito', text: 'E vem mais!'}],
-    sticker: {text: '30 EPs', color: COLORS.danger},
-    caption: `30 episódios de pequenos dramas da vida adulta. 🍿\n\nMaratona completa no canal do YouTube (link na bio) e segue ${IG} pra não perder os novos! 👇\n\n${TAGS}`,
+    sticker: {text: '+15 EPs', color: COLORS.danger},
+    caption: `Mais de 15 episódios de pequenos dramas da vida adulta (e um novo por dia). 🍿\n\nMaratona completa no canal do YouTube (link na bio) e segue ${IG} pra não perder os novos! 👇\n\n${TAGS}`,
   },
   {
     bg: '#FFE3C2',
@@ -192,8 +192,8 @@ export const FOLLOW_POSTS: FollowPostSpec[] = [
     sub: 'episódios de 30 segundos (só mais um...)',
     bolota: {expression: 'tired', rightArm: 70},
     palito: {expression: 'happy', leftArm: 150},
-    bubbles: [{side: 'bolota', text: 'Só mais um...'}, {side: 'palito', text: 'São 30!'}],
-    caption: `Insônia? Temos 30 episódios de 30 segundos. 🌙🍿\n\n(Ninguém assiste só um.) Maratona no YouTube e segue ${IG}! 👇\n\n${TAGS}`,
+    bubbles: [{side: 'bolota', text: 'Só mais um...'}, {side: 'palito', text: 'São mais de 20!'}],
+    caption: `Insônia? Temos mais de 20 episódios de 30 segundos. 🌙🍿\n\n(Ninguém assiste só um.) Maratona no YouTube e segue ${IG}! 👇\n\n${TAGS}`,
   },
   {
     bg: COLORS.brand,

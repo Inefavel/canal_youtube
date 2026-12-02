@@ -108,9 +108,9 @@ Seguir @bolotaepalito e se inscrever no YouTube custa R$ 0,00. Bora? 👇
 
 # Série 2 (posts 11–20)
 
-## 11. 30 EPISÓDIOS E CONTANDO
+## 11. +15 EPISÓDIOS PRA MARATONAR
 ```
-30 episódios de pequenos dramas da vida adulta. 🍿
+Mais de 15 episódios de pequenos dramas da vida adulta (e um novo por dia). 🍿
 
 Maratona completa no canal do YouTube (link na bio) e segue @bolotaepalito pra não perder os novos! 👇
 
@@ -155,7 +155,7 @@ Segue @bolotaepalito e se inscreve no canal do YouTube pra ver todos os episódi
 
 ## 16. SEM SONO? MARATONA!
 ```
-Insônia? Temos 30 episódios de 30 segundos. 🌙🍿
+Insônia? Temos mais de 20 episódios de 30 segundos. 🌙🍿
 
 (Ninguém assiste só um.) Maratona no YouTube e segue @bolotaepalito! 👇
 
