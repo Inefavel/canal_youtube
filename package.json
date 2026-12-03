@@ -29,6 +29,7 @@
     "render:ep10": "npm run audio && remotion render Ep10FelizSexta out/ep10-feliz-sexta.mp4",
     "thumb:ep10": "remotion still Ep10Thumb out/ep10-thumb.png",
     "render:ep11": "npm run audio && remotion render Ep11GrupoFamilia out/ep11-grupo-familia.mp4",
+    "render:ep11-3d": "npm run audio && remotion render Ep11GrupoFamilia3D out/ep11-grupo-familia-3d.mp4",
     "thumb:ep11": "remotion still Ep11Thumb out/ep11-thumb.png",
     "render:ep12": "npm run audio && remotion render Ep12Captcha out/ep12-captcha.mp4",
     "thumb:ep12": "remotion still Ep12Thumb out/ep12-thumb.png",
