@@ -90,7 +90,15 @@
     "render:ep40": "npm run audio && remotion render Ep40Retrospectiva out/ep40-retrospectiva.mp4",
     "thumb:ep40": "remotion still Ep40Thumb out/ep40-thumb.png",
     "brand": "remotion still ProfilePicture out/brand/foto-perfil.png && remotion still ChannelBanner out/brand/banner.png && remotion still PromoPost out/brand/post-divulgacao.png",
-    "follow": "for i in 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20; do remotion still Follow$i out/brand/seguir-$i.png; done"
+    "follow": "for i in 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20; do remotion still Follow$i out/brand/seguir-$i.png; done",
+    "render:ep13-3d": "npm run audio && remotion render Ep13Carregador3D out/ep13-carregador-3d.mp4",
+    "render:ep14-3d": "npm run audio && remotion render Ep14Spoiler3D out/ep14-spoiler-3d.mp4",
+    "render:ep15-3d": "npm run audio && remotion render Ep15Entrega3D out/ep15-entrega-3d.mp4",
+    "render:ep16-3d": "npm run audio && remotion render Ep16Termos3D out/ep16-termos-3d.mp4",
+    "render:ep17-3d": "npm run audio && remotion render Ep17Promocao3D out/ep17-promocao-3d.mp4",
+    "render:ep18-3d": "npm run audio && remotion render Ep18ModoAviao3D out/ep18-modo-aviao-3d.mp4",
+    "render:ep19-3d": "npm run audio && remotion render Ep19FilaBanco3D out/ep19-fila-banco-3d.mp4",
+    "render:ep20-3d": "npm run audio && remotion render Ep20SenhaCartao3D out/ep20-senha-cartao-3d.mp4"
   },
   "type": "module",
   "dependencies": {
