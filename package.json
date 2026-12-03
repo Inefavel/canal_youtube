@@ -98,7 +98,17 @@
     "render:ep17-3d": "npm run audio && remotion render Ep17Promocao3D out/ep17-promocao-3d.mp4",
     "render:ep18-3d": "npm run audio && remotion render Ep18ModoAviao3D out/ep18-modo-aviao-3d.mp4",
     "render:ep19-3d": "npm run audio && remotion render Ep19FilaBanco3D out/ep19-fila-banco-3d.mp4",
-    "render:ep20-3d": "npm run audio && remotion render Ep20SenhaCartao3D out/ep20-senha-cartao-3d.mp4"
+    "render:ep20-3d": "npm run audio && remotion render Ep20SenhaCartao3D out/ep20-senha-cartao-3d.mp4",
+    "render:ep21-3d": "npm run audio && remotion render Ep21ContaDeLuz3D out/ep21-conta-de-luz-3d.mp4",
+    "render:ep22-3d": "npm run audio && remotion render Ep22WifiVizinho3D out/ep22-wifi-vizinho-3d.mp4",
+    "render:ep23-3d": "npm run audio && remotion render Ep23Balanca3D out/ep23-balanca-3d.mp4",
+    "render:ep24-3d": "npm run audio && remotion render Ep24Reuniao3D out/ep24-reuniao-3d.mp4",
+    "render:ep25-3d": "npm run audio && remotion render Ep25UltimoPedaco3D out/ep25-ultimo-pedaco-3d.mp4",
+    "render:ep26-3d": "npm run audio && remotion render Ep26Atualizacao3D out/ep26-atualizacao-3d.mp4",
+    "render:ep27-3d": "npm run audio && remotion render Ep27Autoatendimento3D out/ep27-autoatendimento-3d.mp4",
+    "render:ep28-3d": "npm run audio && remotion render Ep28VivaVoz3D out/ep28-viva-voz-3d.mp4",
+    "render:ep29-3d": "npm run audio && remotion render Ep29Seguro3D out/ep29-seguro-3d.mp4",
+    "render:ep30-3d": "npm run audio && remotion render Ep30FimDeAno3D out/ep30-fim-de-ano-3d.mp4"
   },
   "type": "module",
   "dependencies": {

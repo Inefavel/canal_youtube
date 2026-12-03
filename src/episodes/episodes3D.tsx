@@ -17,6 +17,26 @@ import d17 from './ep17-promocao/dialogue.json';
 import d18 from './ep18-modo-aviao/dialogue.json';
 import d19 from './ep19-fila-banco/dialogue.json';
 import d20 from './ep20-senha-cartao/dialogue.json';
+import {TIMELINE as EP21} from './ep21-conta-de-luz/Episode21';
+import {TIMELINE as EP22} from './ep22-wifi-vizinho/Episode22';
+import {TIMELINE as EP23} from './ep23-balanca/Episode23';
+import {TIMELINE as EP24} from './ep24-reuniao/Episode24';
+import {TIMELINE as EP25} from './ep25-ultimo-pedaco/Episode25';
+import {TIMELINE as EP26} from './ep26-atualizacao/Episode26';
+import {TIMELINE as EP27} from './ep27-autoatendimento/Episode27';
+import {TIMELINE as EP28} from './ep28-viva-voz/Episode28';
+import {TIMELINE as EP29} from './ep29-seguro/Episode29';
+import {TIMELINE as EP30} from './ep30-fim-de-ano/Episode30';
+import d21 from './ep21-conta-de-luz/dialogue.json';
+import d22 from './ep22-wifi-vizinho/dialogue.json';
+import d23 from './ep23-balanca/dialogue.json';
+import d24 from './ep24-reuniao/dialogue.json';
+import d25 from './ep25-ultimo-pedaco/dialogue.json';
+import d26 from './ep26-atualizacao/dialogue.json';
+import d27 from './ep27-autoatendimento/dialogue.json';
+import d28 from './ep28-viva-voz/dialogue.json';
+import d29 from './ep29-seguro/dialogue.json';
+import d30 from './ep30-fim-de-ano/dialogue.json';
 
 /**
  * Versões 3D dos EP13–EP20 (clipes do vidIQ/MiniMax H3 a partir da folha de modelo 3D).
@@ -26,7 +46,7 @@ const L = (line: string, offset = 0, edge: 'start' | 'end' = 'start') => ({line,
 /** Final reaproveitado do EP11 3D: Bolota largado na mesa da cozinha, cara de cansado. */
 const DEADPAN_KITCHEN = 'clips/ep11-3d/g-odeio-bom-dia';
 
-type Spec = {id: string; timeline: Timeline; dialogue: unknown; cuts: Cut3D[]; shock?: string[]; names?: Record<string, string>};
+type Spec = {id: string; timeline: Timeline; dialogue: unknown; cuts: Cut3D[]; shock?: string[]; names?: Record<string, string>; question?: string};
 
 const c = (ep: string, name: string, at: Cut3D['at'], extra: Partial<Cut3D> = {}): Cut3D => ({clip: `clips/${ep}-3d/${name}`, at, ...extra});
 
@@ -160,6 +180,58 @@ export const SPECS_3D: Spec[] = [
       c('ep20', '7-odeio-senha', L('l9', -0.5)),
     ],
   },
+  // ---- Temporada 3 (gancho no 1º segundo + cartela "E VOCÊ?") ----
+  {
+    id: 'Ep21ContaDeLuz3D', timeline: EP21, dialogue: d21, shock: ['l1'],
+    question: 'Qual foi a conta mais absurda que já chegou pra você?',
+    cuts: [c('ep21', '1-conta', 0), c('ep21', '2-economia', L('l2', -0.3)), c('ep21', '3-desliga-tudo', L('l3', -0.3)), c('ep21', '4-escuro', L('l4', -0.3)), c('ep21', '5-vela', L('l5', -0.3)), c('ep21', '6-ar-gato', L('l6', -0.3)), c('ep21', '7-sem-gato', L('l7', -0.3)), c('ep21', '8-fresquinho', L('l8', -0.3)), c('ep21', '9-odeio-conta', L('l9', -0.5))],
+  },
+  {
+    id: 'Ep22WifiVizinho3D', timeline: EP22, dialogue: d22, shock: ['l1'],
+    question: 'Você já pediu a senha do Wi-Fi do vizinho? 1 = sim, 2 = nunca',
+    cuts: [c('ep22', '1-sem-internet', 0), c('ep22', '2-rede-aberta', L('l2', -0.3)), c('ep22', '3-senhas', L('l3', -0.3)), c('ep22', '4-desisto', L('l4', -0.3)), c('ep22', '5-palito-senha', L('l5', -0.3)), c('ep22', '6-conectou', L('l6', -0.4)), c('ep22', '7-rede-minha', L('l7', -0.3)), c('ep22', '8-odeio-wifi', L('l8', -0.5))],
+  },
+  {
+    id: 'Ep23Balanca3D', timeline: EP23, dialogue: d23, shock: ['l1', 'l4'],
+    question: 'Qual é a sua desculpa favorita na balança?',
+    cuts: [c('ep23', '1-erro', 0), c('ep23', '2-tira-sapato', L('l2', -0.3)), c('ep23', '3-respiracao', L('l3', -0.3), {scale: 1.36}), c('ep23', '4-cento-vinte', L('l4', -0.3)), c('ep23', '5-pe-palito', L('l5', -0.3)), c('ep23', '6-pisando', L('l6', -0.2)), c('ep23', '7-apoio-moral', L('l7', -0.2)), c('ep23', '8-odeio-balanca', L('l8', -0.5))],
+  },
+  {
+    id: 'Ep24Reuniao3D', timeline: EP24, dialogue: d24, shock: ['l1'],
+    question: 'Quanto tempo durou a sua pior reunião?',
+    cuts: [c('ep24', '1-tres-horas', 0), c('ep24', '2-pauta', L('l2', -0.3)), c('ep24', '3-azul', L('l3', -0.3)), c('ep24', '4-ouvir-todos', L('l4', -0.3)), c('ep24', '5-palito-cor', L('l5', -0.3)), c('ep24', '6-outra-reuniao', L('l6', -0.5)), c('ep24', '7-odeio-reuniao', L('l7', -0.5))],
+  },
+  {
+    id: 'Ep25UltimoPedaco3D', timeline: EP25, dialogue: d25, shock: ['l1'],
+    question: 'Último pedaço: você divide ou disputa?',
+    cuts: [c('ep25', '1-ultimo-pedaco', 0), c('ep25', '2-disputa', L('l2', -0.1)), c('ep25', '3-metade', L('l5', -0.3)), c('ep25', '4-cade-pizza', L('l6', -0.3)), c('ep25', '5-entregador', L('l7', -0.3)), c('ep25', '6-odeio-dividir', L('l8', -0.5))],
+  },
+  {
+    id: 'Ep26Atualizacao3D', timeline: EP26, dialogue: d26, shock: ['l1'], names: {celular: 'CELULAR'},
+    question: 'Qual atualização acabou com o seu celular?',
+    cuts: [c('ep26', '1-147', 0), c('ep26', '2-reiniciando', L('l2', -0.3)), c('ep26', '3-nove-vezes', L('l3', -0.3)), c('ep26', '4-sem-voltar', L('l4', -0.3)), c('ep26', '5-unico-botao', L('l5', -0.3)), c('ep26', '6-emojis', L('l6', -0.3)), c('ep26', '7-odeio-atualizacao', L('l7', -0.5))],
+  },
+  {
+    id: 'Ep27Autoatendimento3D', timeline: EP27, dialogue: d27, shock: ['l4'], names: {maquina: 'CAIXA'},
+    question: 'Caixa normal ou autoatendimento? Responde aqui',
+    cuts: [c('ep27', '1-item-inesperado', 0), c('ep27', '2-banana', L('l2', -0.3)), c('ep27', '3-de-novo', L('l3', -0.3)), c('ep27', '4-nem-coloquei', L('l4', -0.3)), c('ep27', '5-atendente', L('l5', -0.3)), c('ep27', '6-trabalha-aqui', L('l6', -0.3)), c('ep27', '7-mochila', L('l7', -0.3)), {clip: 'clips/ep20-3d/7-odeio-senha', at: L('l8', -0.5)}],
+  },
+  {
+    id: 'Ep28VivaVoz3D', timeline: EP28, dialogue: d28, shock: ['l2'], names: {palito: 'ÁUDIO DO PALITO', chefe: 'PASSAGEIRO AO LADO'},
+    question: 'Já passou vergonha com áudio no viva-voz?',
+    cuts: [c('ep28', '1-audio', 0), c('ep28', '2-para', L('l2', -0.3)), c('ep28', '3-ronca', L('l3', -0.3)), c('ep28', '4-ninguem-ouviu', L('l4', -0.3)), c('ep28', '5-chefe', L('l5', -0.3)), c('ep28', '6-odeio-viva-voz', L('l6', -0.5))],
+  },
+  {
+    id: 'Ep29Seguro3D', timeline: EP29, dialogue: d29, shock: ['l1'],
+    question: 'Você faz seguro do celular ou vive perigosamente?',
+    cuts: [c('ep29', '1-celular-caindo', 0), c('ep29', '2-peguei', L('l2', -0.2)), c('ep29', '3-e-o-cafe', L('l3', -0.3)), c('ep29', '4-notebook', L('l5', -0.3)), c('ep29', '5-seguro-cobre', L('l6', -0.3)), c('ep29', '6-so-celular', L('l7', -0.3)), c('ep29', '7-odeio-seguro', L('l8', -0.5))],
+  },
+  {
+    id: 'Ep30FimDeAno3D', timeline: EP30, dialogue: d30, shock: ['l1'],
+    question: 'Quantas metas deste ano você cumpriu? Seja sincero',
+    cuts: [c('ep30', '1-dezembro', 0), c('ep30', '2-metas', L('l2', -0.3)), c('ep30', '3-zero-de-tres', L('l3', -0.3)), c('ep30', '4-cumpri-todas', L('l4', -0.3)), c('ep30', '5-quais', L('l5', -0.3)), c('ep30', '6-acordar-comer', L('l6', -0.3)), c('ep30', '7-odeio-fim-de-ano', L('l7', -0.5))],
+  },
+
 ];
 
 export const EPISODES_3D = SPECS_3D.map((s) => ({
@@ -171,5 +243,6 @@ export const EPISODES_3D = SPECS_3D.map((s) => ({
     cuts: s.cuts,
     shockLines: s.shock,
     speakerNames: s.names,
+    question: s.question,
   }),
 }));

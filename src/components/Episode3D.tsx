@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {VIDEO} from '../config/tokens';
+import {COLORS, VIDEO} from '../config/tokens';
+import {ScreenCard} from './ScreenCard';
 import {sec} from '../config/timing';
 import {EpisodeShell, SPEAKERS} from './EpisodeShell';
 import type {Dialogue, Timeline} from './timeline';
@@ -30,12 +31,16 @@ export const make3DEpisode = (opts: {
   speakerNames?: Record<string, string>;
   /** Falas com tremor de câmera (gritos). */
   shockLines?: string[];
+  /** Pergunta final (cartela "E VOCÊ?") depois da última fala, como nos episódios da T3. */
+  question?: string;
 }): React.FC => {
   const {dialogue, timeline, cuts} = opts;
   const at = (c: Cue3D) =>
     typeof c === 'number' ? sec(c) : (c.edge === 'end' ? timeline.endOf(c.line) : timeline.startOf(c.line)) + sec(c.offset ?? 0);
   const total = timeline.durationInFrames;
   const starts = cuts.map((c, i) => (i === 0 ? 0 : at(c.at)));
+  const lastLine = dialogue.lines[dialogue.lines.length - 1].id;
+  const questionAt = timeline.endOf(lastLine) + sec(0.3);
 
   const Episode: React.FC = () => {
     const frame = useCurrentFrame();
@@ -51,6 +56,20 @@ export const make3DEpisode = (opts: {
         speakerColors={SPEAKERS.colors}
         speakerNames={{...SPEAKERS.names, ...opts.speakerNames}}
         irisStart={total - sec(0.5)}
+        overlay={
+          opts.question ? (
+            <ScreenCard
+              frame={frame}
+              fps={fps}
+              start={questionAt}
+              end={total + 10}
+              title="E VOCÊ?"
+              accent={COLORS.brandDeep}
+              rows={[{text: opts.question, bold: true}, {text: 'Responde nos comentários!', color: '#57606F'}]}
+              top={620}
+            />
+          ) : null
+        }
       >
         <AbsoluteFill style={{backgroundColor: '#000'}}>
           {cuts.map((c, i) => {
