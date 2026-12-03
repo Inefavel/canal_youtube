@@ -37,6 +37,26 @@ import d27 from './ep27-autoatendimento/dialogue.json';
 import d28 from './ep28-viva-voz/dialogue.json';
 import d29 from './ep29-seguro/dialogue.json';
 import d30 from './ep30-fim-de-ano/dialogue.json';
+import {TIMELINE as EP31} from './ep31-ano-novo/Episode31';
+import {TIMELINE as EP32} from './ep32-codigo/Episode32';
+import {TIMELINE as EP33} from './ep33-assinaturas/Episode33';
+import {TIMELINE as EP34} from './ep34-liquidificador/Episode34';
+import {TIMELINE as EP35} from './ep35-fila-pao/Episode35';
+import {TIMELINE as EP36} from './ep36-videochamada/Episode36';
+import {TIMELINE as EP37} from './ep37-dieta/Episode37';
+import {TIMELINE as EP38} from './ep38-gps/Episode38';
+import {TIMELINE as EP39} from './ep39-montagem/Episode39';
+import {TIMELINE as EP40} from './ep40-retrospectiva/Episode40';
+import d31 from './ep31-ano-novo/dialogue.json';
+import d32 from './ep32-codigo/dialogue.json';
+import d33 from './ep33-assinaturas/dialogue.json';
+import d34 from './ep34-liquidificador/dialogue.json';
+import d35 from './ep35-fila-pao/dialogue.json';
+import d36 from './ep36-videochamada/dialogue.json';
+import d37 from './ep37-dieta/dialogue.json';
+import d38 from './ep38-gps/dialogue.json';
+import d39 from './ep39-montagem/dialogue.json';
+import d40 from './ep40-retrospectiva/dialogue.json';
 
 /**
  * Versões 3D dos EP13–EP20 (clipes do vidIQ/MiniMax H3 a partir da folha de modelo 3D).
@@ -232,6 +252,57 @@ export const SPECS_3D: Spec[] = [
     cuts: [c('ep30', '1-dezembro', 0), c('ep30', '2-metas', L('l2', -0.3)), c('ep30', '3-zero-de-tres', L('l3', -0.3)), c('ep30', '4-cumpri-todas', L('l4', -0.3)), c('ep30', '5-quais', L('l5', -0.3)), c('ep30', '6-acordar-comer', L('l6', -0.3)), c('ep30', '7-odeio-fim-de-ano', L('l7', -0.5))],
   },
 
+  // ---- Temporada 4 ----
+  {
+    id: 'Ep31AnoNovo3D', timeline: EP31, dialogue: d31, shock: ['l1'],
+    question: 'Qual resolução de ano novo você já abandonou?',
+    cuts: [c('ep31', '1-agora-vai', 0), c('ep31', '2-resolucoes', L('l2', -0.3)), c('ep31', '3-meia-noite', L('l3', -0.3)), c('ep31', '4-risca', L('l4', -0.3)), c('ep31', '5-panetone', L('l5', -0.3)), c('ep31', '6-odeio-ano-novo', L('l7', -0.5))],
+  },
+  {
+    id: 'Ep32Codigo3D', timeline: EP32, dialogue: d32, shock: ['l6'], names: {app: 'APP'},
+    question: 'SMS ou e-mail: por onde o código chega mais rápido pra você?',
+    cuts: [c('ep32', '1-digite', 0), c('ep32', '2-cade', L('l2', -0.3)), c('ep32', '3-expirado', L('l3', -0.3)), c('ep32', '4-doze', L('l4', -0.3)), c('ep32', '5-palito-codigos', L('l5', -0.3)), c('ep32', '6-cadastrou', L('l6', -0.3)), c('ep32', '7-quer-o-codigo', L('l7', -0.3)), c('ep32', '8-odeio-codigo', L('l8', -0.5))],
+  },
+  {
+    id: 'Ep33Assinaturas3D', timeline: EP33, dialogue: d33, shock: ['l1'],
+    question: 'Quantas assinaturas você paga e nem usa?',
+    cuts: [c('ep33', '1-dezessete', 0), c('ep33', '2-cancela', L('l2', -0.3)), c('ep33', '3-meditacao', L('l3', -0.3)), c('ep33', '4-ansiedade', L('l4', -0.3)), c('ep33', '5-palito-assina', L('l6', -0.3)), c('ep33', '6-odeio-assinatura', L('l7', -0.5))],
+  },
+  {
+    id: 'Ep34Liquidificador3D', timeline: EP34, dialogue: d34, shock: ['l1', 'l5'],
+    question: 'Qual barulho de quem mora com você você não aguenta?',
+    cuts: [c('ep34', '1-seis-da-manha', 0), c('ep34', '2-vitamina', L('l2', -0.4)), c('ep34', '3-escondi', L('l3', -0.3)), c('ep34', '4-garfo', L('l4', -0.3)), c('ep34', '5-no-garfo', L('l5', -0.2)), c('ep34', '6-odeio-vitamina', L('l7', -0.5))],
+  },
+  {
+    id: 'Ep35FilaPao3D', timeline: EP35, dialogue: d35, shock: ['l1'], names: {painel: 'PAINEL'},
+    question: 'Enquete: pão francês ou pão de queijo? Responde 1 ou 2!',
+    cuts: [c('ep35', '1-senha-98', 0), c('ep35', '2-finalmente', L('l2', -0.3)), c('ep35', '3-acabou', L('l4', -0.3)), c('ep35', '4-trabalha-aqui', L('l5', -0.2)), c('ep35', '5-ultimo-pao', L('l6', -0.3)), c('ep35', '6-odeio-padaria', L('l7', -0.5))],
+  },
+  {
+    id: 'Ep36Videochamada3D', timeline: EP36, dialogue: d36, shock: [], names: {vo: 'VÓ'},
+    question: 'Quem da sua família nunca acerta a câmera?',
+    cuts: [c('ep36', '1-teto', 0), c('ep36', '2-camera', L('l2', -0.3)), c('ep36', '3-dedo', L('l3', -0.3)), c('ep36', '4-mudo', L('l5', -0.3)), c('ep36', '5-tchau', L('l6', -0.3)), c('ep36', '6-odeio-videochamada', L('l7', -0.5))],
+  },
+  {
+    id: 'Ep37Dieta3D', timeline: EP37, dialogue: d37, shock: ['l1'],
+    question: 'Sua dieta dura até que horas da segunda?',
+    cuts: [c('ep37', '1-dieta', 0), c('ep37', '2-pao-de-queijo', L('l2', -0.3)), c('ep37', '3-segunda-que-vem', L('l3', -0.3)), c('ep37', '4-nem-conta', L('l4', -0.3)), c('ep37', '5-bolo', L('l5', -0.3)), c('ep37', '6-odeio-segunda', L('l6', -0.5))],
+  },
+  {
+    id: 'Ep38Gps3D', timeline: EP38, dialogue: d38, shock: ['l2'], names: {gps: 'GPS'},
+    question: 'Enquete: você confia no GPS (1) ou no instinto (2)?',
+    cuts: [c('ep38', '1-recalculando', 0), c('ep38', '2-direita', L('l3', -0.3)), c('ep38', '3-ponto-de-partida', L('l5', -0.3)), c('ep38', '4-palito-a-pe', L('l6', -0.3)), c('ep38', '5-odeio-gps', L('l7', -0.5))],
+  },
+  {
+    id: 'Ep39Montagem3D', timeline: EP39, dialogue: d39, shock: ['l1'],
+    question: 'Já montou móvel e sobrou parafuso?',
+    cuts: [c('ep39', '1-147-pecas', 0), c('ep39', '2-manual', L('l2', -0.3)), c('ep39', '3-pronto', L('l3', -0.3)), c('ep39', '4-parafusos', L('l4', -0.3)), c('ep39', '5-normal', L('l5', -0.3)), c('ep39', '6-desaba', L('l6', -0.4)), c('ep39', '7-odeio-montar', L('l7', -0.5))],
+  },
+  {
+    id: 'Ep40Retrospectiva3D', timeline: EP40, dialogue: d40, shock: ['l3'], names: {app: 'RETROSPECTIVA'},
+    question: 'Qual foi o seu episódio favorito do ano?',
+    cuts: [c('ep40', '1-retrospectiva', 0), c('ep40', '2-300-horas', L('l2', -0.3)), c('ep40', '3-trezentas', L('l3', -0.3)), c('ep40', '4-audio-palito', L('l4', -0.3)), c('ep40', '5-artista', L('l5', -0.3)), c('ep40', '6-odeio-retrospectiva', L('l6', -0.5))],
+  },
 ];
 
 export const EPISODES_3D = SPECS_3D.map((s) => ({

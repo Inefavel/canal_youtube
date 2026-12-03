@@ -108,7 +108,17 @@
     "render:ep27-3d": "npm run audio && remotion render Ep27Autoatendimento3D out/ep27-autoatendimento-3d.mp4",
     "render:ep28-3d": "npm run audio && remotion render Ep28VivaVoz3D out/ep28-viva-voz-3d.mp4",
     "render:ep29-3d": "npm run audio && remotion render Ep29Seguro3D out/ep29-seguro-3d.mp4",
-    "render:ep30-3d": "npm run audio && remotion render Ep30FimDeAno3D out/ep30-fim-de-ano-3d.mp4"
+    "render:ep30-3d": "npm run audio && remotion render Ep30FimDeAno3D out/ep30-fim-de-ano-3d.mp4",
+    "render:ep31-3d": "npm run audio && remotion render Ep31AnoNovo3D out/ep31-ano-novo-3d.mp4",
+    "render:ep32-3d": "npm run audio && remotion render Ep32Codigo3D out/ep32-codigo-3d.mp4",
+    "render:ep33-3d": "npm run audio && remotion render Ep33Assinaturas3D out/ep33-assinaturas-3d.mp4",
+    "render:ep34-3d": "npm run audio && remotion render Ep34Liquidificador3D out/ep34-liquidificador-3d.mp4",
+    "render:ep35-3d": "npm run audio && remotion render Ep35FilaPao3D out/ep35-fila-pao-3d.mp4",
+    "render:ep36-3d": "npm run audio && remotion render Ep36Videochamada3D out/ep36-videochamada-3d.mp4",
+    "render:ep37-3d": "npm run audio && remotion render Ep37Dieta3D out/ep37-dieta-3d.mp4",
+    "render:ep38-3d": "npm run audio && remotion render Ep38Gps3D out/ep38-gps-3d.mp4",
+    "render:ep39-3d": "npm run audio && remotion render Ep39Montagem3D out/ep39-montagem-3d.mp4",
+    "render:ep40-3d": "npm run audio && remotion render Ep40Retrospectiva3D out/ep40-retrospectiva-3d.mp4"
   },
   "type": "module",
   "dependencies": {
