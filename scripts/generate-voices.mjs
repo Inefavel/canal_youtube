@@ -7,6 +7,8 @@
  *  - grava duração e alinhamento em src/episodes/<pasta>/voices.json (usado no lip-sync e nas legendas)
  *
  * Cache: só regenera a fala se o texto, a voz, o modelo ou os ajustes mudarem.
+ * Episódios em "frozenEpisodes" (src/config/voices.json) já foram publicados ou agendados e
+ * nunca são regenerados, mesmo que a voz de um personagem mude. Só --force os regenera.
  *
  * Uso:
  *   npm run voices                 # todos os episódios
@@ -78,6 +80,10 @@ for (const folder of readdirSync(episodesDir)) {
   if (!existsSync(dialoguePath)) continue;
   const ep = JSON.parse(readFileSync(dialoguePath, 'utf8'));
   if (ONLY && ep.episode !== ONLY) continue;
+  if (!FORCE && config.frozenEpisodes?.includes(ep.episode)) {
+    console.log(`\n${ep.episode} (congelado: já publicado/agendado, mantém as vozes antigas)`);
+    continue;
+  }
 
   const voicesPath = join(episodesDir, folder, 'voices.json');
   const previous = existsSync(voicesPath) ? JSON.parse(readFileSync(voicesPath, 'utf8')) : {lines: {}};
