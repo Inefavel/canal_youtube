@@ -1,0 +1,111 @@
+{
+  "episode": "ep42",
+  "title": "O Décimo Terceiro",
+  "tail": 3.2,
+  "music": {
+    "id": "ep42-bg",
+    "bpm": 104,
+    "volume": 0.13
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "bolota",
+      "text": "CAIU O DÉCIMO TERCEIRO!",
+      "tts": "Caiu o décimo terceiro!",
+      "start": 0.15
+    },
+    {
+      "id": "l2",
+      "speaker": "bolota",
+      "text": "Viagem, celular novo... esse ano eu vou viver!",
+      "gap": 0.4
+    },
+    {
+      "id": "l3",
+      "speaker": "bolota",
+      "text": "Peraí. Fatura do cartão. IPVA. Presente de Natal...",
+      "gap": 0.5
+    },
+    {
+      "id": "l4",
+      "speaker": "palito",
+      "text": "E o Pix que você me deve desde março!",
+      "gap": 0.4
+    },
+    {
+      "id": "l5",
+      "speaker": "bolota",
+      "text": "Sobrou... três reais e doze centavos.",
+      "gap": 0.5
+    },
+    {
+      "id": "l6",
+      "speaker": "palito",
+      "text": "Dá pra um panetone! Pequeno.",
+      "gap": 0.4
+    },
+    {
+      "id": "l7",
+      "speaker": "bolota",
+      "text": "...Eu odeio décimo terceiro.",
+      "gap": 0.8
+    }
+  ],
+  "sfx": [
+    {
+      "id": "s0",
+      "type": "ding",
+      "at": 0.0
+    },
+    {
+      "id": "s1",
+      "type": "pop",
+      "line": "l3",
+      "edge": "start",
+      "offset": 0.5
+    },
+    {
+      "id": "s2",
+      "type": "pop",
+      "line": "l3",
+      "edge": "start",
+      "offset": 1.4
+    },
+    {
+      "id": "s3",
+      "type": "pop",
+      "line": "l3",
+      "edge": "end",
+      "offset": -0.4
+    },
+    {
+      "id": "s4",
+      "type": "whoosh",
+      "line": "l4",
+      "edge": "start",
+      "offset": -0.6
+    },
+    {
+      "id": "s5",
+      "type": "buzz",
+      "line": "l5",
+      "edge": "start",
+      "offset": 0.2
+    },
+    {
+      "id": "s6",
+      "type": "boing",
+      "line": "l7",
+      "edge": "start",
+      "offset": -0.5
+    },
+    {
+      "id": "s7",
+      "type": "pop",
+      "line": "l7",
+      "edge": "end",
+      "offset": 0.3
+    }
+  ]
+}

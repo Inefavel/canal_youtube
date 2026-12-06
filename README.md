@@ -96,6 +96,9 @@ docs/            biblia-do-canal.md
 | 38 | Recalculando Rota (T4) | Carro |
 | 39 | Manual de Montagem (T4) | Quarto |
 | 40 | Retrospectiva (T4, final) | Quarto |
+| 41 | Amigo Secreto da Firma (especial de dezembro) | Escritório |
+| 42 | O Décimo Terceiro (especial de dezembro) | Cozinha |
+| 43 | Aos 20 vs. Aos 30 | Quarto |
 
 ## Vozes (ElevenLabs)
 As falas são geradas pela API da ElevenLabs com **tempo por caractere**, que alimenta o lip-sync e as legendas palavra a palavra.

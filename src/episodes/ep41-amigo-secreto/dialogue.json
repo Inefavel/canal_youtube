@@ -1,0 +1,112 @@
+{
+  "episode": "ep41",
+  "title": "Amigo Secreto da Firma",
+  "tail": 3.2,
+  "music": {
+    "id": "ep41-bg",
+    "bpm": 112,
+    "volume": 0.13
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "bolota",
+      "text": "TIREI O CHEFE?!",
+      "tts": "Tirei o chefe?!",
+      "start": 0.15
+    },
+    {
+      "id": "l2",
+      "speaker": "bolota",
+      "text": "Amigo secreto da firma. Limite: cinquenta reais.",
+      "gap": 0.4
+    },
+    {
+      "id": "l3",
+      "speaker": "bolota",
+      "text": "O que se dá pra um chefe com cinquenta reais?!",
+      "gap": 0.4
+    },
+    {
+      "id": "l4",
+      "speaker": "palito",
+      "text": "Relaxa, eu já comprei pra você!",
+      "gap": 0.6
+    },
+    {
+      "id": "l5",
+      "speaker": "bolota",
+      "text": "Uma caneca escrito \"Melhor Funcionário\"?!",
+      "tts": "Uma caneca escrito Melhor Funcionário?!",
+      "gap": 0.4
+    },
+    {
+      "id": "l6",
+      "speaker": "palito",
+      "text": "Ele amou! Te escolheu pra organizar a festa do ano que vem!",
+      "gap": 0.5
+    },
+    {
+      "id": "l7",
+      "speaker": "bolota",
+      "text": "...Eu odeio amigo secreto.",
+      "gap": 0.8
+    }
+  ],
+  "sfx": [
+    {
+      "id": "s0",
+      "type": "boing",
+      "at": 0.0
+    },
+    {
+      "id": "s1",
+      "type": "pop",
+      "line": "l2",
+      "edge": "end",
+      "offset": -0.3
+    },
+    {
+      "id": "s2",
+      "type": "whoosh",
+      "line": "l4",
+      "edge": "start",
+      "offset": -0.6
+    },
+    {
+      "id": "s3",
+      "type": "pop",
+      "line": "l5",
+      "edge": "start",
+      "offset": -0.2
+    },
+    {
+      "id": "s4",
+      "type": "applause",
+      "line": "l6",
+      "edge": "start",
+      "offset": 0.6
+    },
+    {
+      "id": "s5",
+      "type": "ding",
+      "line": "l6",
+      "edge": "end",
+      "offset": 0.1
+    },
+    {
+      "id": "s6",
+      "type": "boing",
+      "line": "l7",
+      "edge": "start",
+      "offset": -0.5
+    },
+    {
+      "id": "s7",
+      "type": "pop",
+      "line": "l7",
+      "edge": "end",
+      "offset": 0.3
+    }
+  ]
+}
