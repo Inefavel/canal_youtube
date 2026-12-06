@@ -25,3 +25,14 @@ EP31 Ano Novo · EP32 Código de Verificação · EP33 Assinaturas · EP34 Liqui
 - **Vozes:** a cota da ElevenLabs renova em **24/12**; a T4 (≈2.300 caracteres) cabe com folga.
 - **Lançamento sugerido:** EP31 em **01/01**, um por dia ao meio-dia até 10/01.
 - **Enquetes:** EP32, EP35 e EP38 terminam com escolha A/B; a opção vencedora aparece citada no episódio seguinte (ex.: "Vocês escolheram pão de queijo!").
+
+## Especiais de dezembro (EP41–43)
+Ideias embasadas em dados do vidIQ (outliers do nicho de humor/vida adulta em Shorts: temas sazonais de fim de ano e "expectativa vs. realidade" por idade). Já produzidos, com vozes.
+
+| # | Título | 0–1 s (imagem + som) | Conflito → virada | Pergunta para os comentários | Cenário |
+|---|---|---|---|---|---|
+| 41 | ✅ **Amigo Secreto da Firma** (EP41) | "VOCÊ TIROU: O CHEFE" + boing. | Limite de R$ 50; o Palito compra uma caneca "Melhor Funcionário". O chefe ama e escolhe o Bolota pra organizar a festa de 2027. | "Qual o pior presente que você já ganhou no amigo secreto?" | Escritório |
+| 42 | ✅ **O Décimo Terceiro** (EP42) | "SALDO R$ 3.200,00" + ding. | Fatura, IPVA, presentes e o Pix do Palito: sobram R$ 3,12. "Dá pra um panetone! Pequeno." | "Seu décimo terceiro durou quanto tempo?" | Cozinha |
+| 43 | ✅ **Aos 20 vs. Aos 30** (EP43) | "LEVANTAR DA CAMA · AOS 30" + boing. | Aos 20: 0,3 s. Aos 30: contar, apoiar, gemer, estalar. De pé... celular ficou na cama. | "Que barulho seu corpo já faz quando você levanta?" | Quarto |
+
+**Calendário:** EP41 e EP42 são sazonais e devem furar a fila diária (EP41 entre 10 e 18/12; EP42 até 20/12). EP43 é atemporal.

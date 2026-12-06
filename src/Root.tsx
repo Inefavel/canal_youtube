@@ -43,6 +43,9 @@ import {Episode37, TIMELINE as EP37} from './episodes/ep37-dieta/Episode37';
 import {Episode38, TIMELINE as EP38} from './episodes/ep38-gps/Episode38';
 import {Episode39, TIMELINE as EP39} from './episodes/ep39-montagem/Episode39';
 import {Episode40, TIMELINE as EP40} from './episodes/ep40-retrospectiva/Episode40';
+import {Episode41, TIMELINE as EP41} from './episodes/ep41-amigo-secreto/Episode41';
+import {Episode42, TIMELINE as EP42} from './episodes/ep42-decimo-terceiro/Episode42';
+import {Episode43, TIMELINE as EP43} from './episodes/ep43-vinte-trinta/Episode43';
 import {BANNER, ChannelBanner} from './branding/ChannelBanner';
 import {PROFILE, ProfilePicture} from './branding/ProfilePicture';
 import {PROMO, PromoPost} from './branding/PromoPost';
@@ -156,6 +159,12 @@ export const RemotionRoot: React.FC = () => (
     <Still id="Ep39Thumb" component={Episode39} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
     <Composition id="Ep40Retrospectiva" component={Episode40} durationInFrames={EP40.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
     <Still id="Ep40Thumb" component={Episode40} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep41AmigoSecreto" component={Episode41} durationInFrames={EP41.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Still id="Ep41Thumb" component={Episode41} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep42DecimoTerceiro" component={Episode42} durationInFrames={EP42.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Still id="Ep42Thumb" component={Episode42} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep43VinteTrinta" component={Episode43} durationInFrames={EP43.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Still id="Ep43Thumb" component={Episode43} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
     <Still id="ProfilePicture" component={ProfilePicture} width={PROFILE.width} height={PROFILE.height} />
     <Still id="PromoPost" component={PromoPost} width={PROMO.width} height={PROMO.height} />
     {FOLLOW_POSTS.map((_, i) => (

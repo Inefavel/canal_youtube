@@ -1,0 +1,118 @@
+{
+  "episode": "ep43",
+  "title": "Aos 20 vs. Aos 30",
+  "tail": 3.2,
+  "music": {
+    "id": "ep43-bg",
+    "bpm": 100,
+    "volume": 0.13
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "bolota",
+      "text": "AI, MINHAS COSTAS!",
+      "tts": "Ai, minhas costas!",
+      "start": 0.15
+    },
+    {
+      "id": "l2",
+      "speaker": "bolota",
+      "text": "Eu só levantei da cama. Dormi de mau jeito.",
+      "gap": 0.4
+    },
+    {
+      "id": "l3",
+      "speaker": "palito",
+      "text": "Aos vinte eu pulava da cama assim, ó!",
+      "gap": 0.5
+    },
+    {
+      "id": "l4",
+      "speaker": "bolota",
+      "text": "Aos trinta: conta até três, apoia, geme...",
+      "gap": 0.4
+    },
+    {
+      "id": "l5",
+      "speaker": "bolota",
+      "text": "...e estala o joelho. Pronto. De pé!",
+      "gap": 0.3
+    },
+    {
+      "id": "l6",
+      "speaker": "palito",
+      "text": "Esqueceu o celular na cama.",
+      "gap": 0.5
+    },
+    {
+      "id": "l7",
+      "speaker": "bolota",
+      "text": "...Eu odeio ter trinta.",
+      "gap": 0.8
+    }
+  ],
+  "sfx": [
+    {
+      "id": "s0",
+      "type": "boing",
+      "at": 0.0
+    },
+    {
+      "id": "s1",
+      "type": "whoosh",
+      "line": "l3",
+      "edge": "start",
+      "offset": -0.6
+    },
+    {
+      "id": "s2",
+      "type": "boing",
+      "line": "l3",
+      "edge": "end",
+      "offset": -0.3
+    },
+    {
+      "id": "s3",
+      "type": "pop",
+      "line": "l4",
+      "edge": "start",
+      "offset": 1.0
+    },
+    {
+      "id": "s4",
+      "type": "pop",
+      "line": "l4",
+      "edge": "end",
+      "offset": -0.5
+    },
+    {
+      "id": "s5",
+      "type": "click",
+      "line": "l5",
+      "edge": "start",
+      "offset": 0.5
+    },
+    {
+      "id": "s6",
+      "type": "ding",
+      "line": "l5",
+      "edge": "end",
+      "offset": 0.1
+    },
+    {
+      "id": "s7",
+      "type": "boing",
+      "line": "l7",
+      "edge": "start",
+      "offset": -0.5
+    },
+    {
+      "id": "s8",
+      "type": "pop",
+      "line": "l7",
+      "edge": "end",
+      "offset": 0.3
+    }
+  ]
+}
