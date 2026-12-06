@@ -57,6 +57,12 @@ import d37 from './ep37-dieta/dialogue.json';
 import d38 from './ep38-gps/dialogue.json';
 import d39 from './ep39-montagem/dialogue.json';
 import d40 from './ep40-retrospectiva/dialogue.json';
+import {TIMELINE as EP41} from './ep41-amigo-secreto/Episode41';
+import {TIMELINE as EP42} from './ep42-decimo-terceiro/Episode42';
+import {TIMELINE as EP43} from './ep43-vinte-trinta/Episode43';
+import d41 from './ep41-amigo-secreto/dialogue.json';
+import d42 from './ep42-decimo-terceiro/dialogue.json';
+import d43 from './ep43-vinte-trinta/dialogue.json';
 
 /**
  * Versões 3D dos EP13–EP20 (clipes do vidIQ/MiniMax H3 a partir da folha de modelo 3D).
@@ -302,6 +308,21 @@ export const SPECS_3D: Spec[] = [
     id: 'Ep40Retrospectiva3D', timeline: EP40, dialogue: d40, shock: ['l3'], names: {app: 'RETROSPECTIVA'},
     question: 'Qual foi o seu episódio favorito do ano?',
     cuts: [c('ep40', '1-retrospectiva', 0), c('ep40', '2-300-horas', L('l2', -0.3)), c('ep40', '3-trezentas', L('l3', -0.3)), c('ep40', '4-audio-palito', L('l4', -0.3)), c('ep40', '5-artista', L('l5', -0.3)), c('ep40', '6-odeio-retrospectiva', L('l6', -0.5))],
+  },
+  {
+    id: 'Ep41AmigoSecreto3D', timeline: EP41, dialogue: d41, shock: ['l1', 'l5'],
+    question: 'Qual o pior presente que você já ganhou no amigo secreto?',
+    cuts: [c('ep41', '1-tirei-o-chefe', 0), c('ep41', '2-cinquenta', L('l2', -0.3)), c('ep41', '3-o-que-dar', L('l3', -0.3)), c('ep41', '4-palito-comprei', L('l4', -0.3)), c('ep41', '5-caneca', L('l5', -0.2)), c('ep41', '6-odeio-amigo-secreto', L('l7', -0.5))],
+  },
+  {
+    id: 'Ep42DecimoTerceiro3D', timeline: EP42, dialogue: d42, shock: ['l1', 'l5'],
+    question: 'Seu décimo terceiro durou quanto tempo?',
+    cuts: [c('ep42', '1-caiu', 0), c('ep42', '2-vou-viver', L('l2', -0.3)), c('ep42', '3-contas', L('l3', -0.3)), c('ep42', '4-pix-palito', L('l4', -0.3)), c('ep42', '5-sobrou', L('l5', -0.2)), c('ep42', '6-panetone', L('l6', -0.3))],
+  },
+  {
+    id: 'Ep43VinteTrinta3D', timeline: EP43, dialogue: d43, shock: ['l1'],
+    question: 'Que barulho seu corpo já faz quando você levanta?',
+    cuts: [c('ep43', '1-costas', 0), c('ep43', '2-mau-jeito', L('l2', -0.3)), c('ep43', '3-palito-pula', L('l3', -0.3)), c('ep43', '4-ritual', L('l4', -0.3)), c('ep43', '5-de-pe', L('l5', -0.3)), c('ep43', '6-celular', L('l6', -0.3))],
   },
 ];
 

@@ -124,7 +124,10 @@
     "render:ep37-3d": "npm run audio && remotion render Ep37Dieta3D out/ep37-dieta-3d.mp4",
     "render:ep38-3d": "npm run audio && remotion render Ep38Gps3D out/ep38-gps-3d.mp4",
     "render:ep39-3d": "npm run audio && remotion render Ep39Montagem3D out/ep39-montagem-3d.mp4",
-    "render:ep40-3d": "npm run audio && remotion render Ep40Retrospectiva3D out/ep40-retrospectiva-3d.mp4"
+    "render:ep40-3d": "npm run audio && remotion render Ep40Retrospectiva3D out/ep40-retrospectiva-3d.mp4",
+    "render:ep41-3d": "npm run audio && remotion render Ep41AmigoSecreto3D out/ep41-amigo-secreto-3d.mp4",
+    "render:ep42-3d": "npm run audio && remotion render Ep42DecimoTerceiro3D out/ep42-decimo-terceiro-3d.mp4",
+    "render:ep43-3d": "npm run audio && remotion render Ep43VinteTrinta3D out/ep43-vinte-trinta-3d.mp4"
   },
   "type": "module",
   "dependencies": {
