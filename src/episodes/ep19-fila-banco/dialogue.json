@@ -1,6 +1,7 @@
 {
   "episode": "ep19",
   "title": "Fila do Banco",
+  "tail": 3.2,
   "music": {
     "id": "ep19-bg",
     "bpm": 88,

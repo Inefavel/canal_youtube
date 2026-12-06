@@ -155,6 +155,7 @@ export const SPECS_3D: Spec[] = [
     id: 'Ep18ModoAviao3D',
     timeline: EP18,
     dialogue: d18,
+    question: 'Quantos minutos você aguenta sem celular? Só o número',
     shock: [],
     cuts: [
       c('ep18', '1-detox', 0),
@@ -171,6 +172,7 @@ export const SPECS_3D: Spec[] = [
     id: 'Ep19FilaBanco3D',
     timeline: EP19,
     dialogue: d19,
+    question: 'Quantos minutos durou sua maior fila? Só o número',
     shock: ['l3'],
     names: {painel: 'PAINEL'},
     cuts: [
@@ -188,6 +190,7 @@ export const SPECS_3D: Spec[] = [
     id: 'Ep20SenhaCartao3D',
     timeline: EP20,
     dialogue: d20,
+    question: 'Você lembra a senha do seu cartão? Sim ou não',
     shock: ['l6'],
     names: {maquina: 'MAQUININHA'},
     cuts: [

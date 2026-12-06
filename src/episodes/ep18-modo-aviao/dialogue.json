@@ -1,6 +1,7 @@
 {
   "episode": "ep18",
   "title": "Modo Avião",
+  "tail": 3.2,
   "music": {
     "id": "ep18-bg",
     "bpm": 100,
