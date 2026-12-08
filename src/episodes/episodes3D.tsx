@@ -57,6 +57,20 @@ import d37 from './ep37-dieta/dialogue.json';
 import d38 from './ep38-gps/dialogue.json';
 import d39 from './ep39-montagem/dialogue.json';
 import d40 from './ep40-retrospectiva/dialogue.json';
+import {TIMELINE as EP41} from './ep41-meia-sumida/Episode41';
+import d41 from './ep41-meia-sumida/dialogue.json';
+import {TIMELINE as EP42} from './ep42-controle-perdido/Episode42';
+import d42 from './ep42-controle-perdido/dialogue.json';
+import {TIMELINE as EP43} from './ep43-elevador/Episode43';
+import d43 from './ep43-elevador/dialogue.json';
+import {TIMELINE as EP44} from './ep44-geladeira/Episode44';
+import d44 from './ep44-geladeira/dialogue.json';
+import {TIMELINE as EP45} from './ep45-fone-embolado/Episode45';
+import d45 from './ep45-fone-embolado/dialogue.json';
+import {TIMELINE as EP46} from './ep46-fila-mercado/Episode46';
+import d46 from './ep46-fila-mercado/dialogue.json';
+import {TIMELINE as EP47} from './ep47-guarda-chuva/Episode47';
+import d47 from './ep47-guarda-chuva/dialogue.json';
 
 /**
  * Versões 3D dos EP13–EP20 (clipes do vidIQ/MiniMax H3 a partir da folha de modelo 3D).
@@ -305,6 +319,41 @@ export const SPECS_3D: Spec[] = [
     id: 'Ep40Retrospectiva3D', timeline: EP40, dialogue: d40, shock: ['l3'], names: {app: 'RETROSPECTIVA'},
     question: 'Qual foi o seu episódio favorito do ano?',
     cuts: [c('ep40', '1-retrospectiva', 0), c('ep40', '2-300-horas', L('l2', -0.3)), c('ep40', '3-trezentas', L('l3', -0.3)), c('ep40', '4-audio-palito', L('l4', -0.3)), c('ep40', '5-artista', L('l5', -0.3)), c('ep40', '6-odeio-retrospectiva', L('l6', -0.5))],
+  },
+  {
+    id: 'Ep41MeiaSumida3D', timeline: EP41, dialogue: d41, shock: ['l3'],
+    question: 'Quantas meias você já perdeu na máquina?',
+    cuts: [c('ep41', 'a', 0, {length: 8}), c('ep41', 'b', L('l4', -0.4), {length: 8})],
+  },
+  {
+    id: 'Ep42ControlePerdido3D', timeline: EP42, dialogue: d42, shock: [],
+    question: 'Onde você já achou o controle?',
+    cuts: [c('ep42', 'a', 0, {length: 8}), c('ep42', 'b', L('l4', -0.4), {length: 8})],
+  },
+  {
+    id: 'Ep43Elevador3D', timeline: EP43, dialogue: d43, shock: [],
+    question: 'Você espera o elevador ou vai de escada?',
+    cuts: [c('ep43', 'a', 0, {length: 8}), c('ep43', 'b', L('l4', -0.4), {length: 8})],
+  },
+  {
+    id: 'Ep44Geladeira3D', timeline: EP44, dialogue: d44, shock: [],
+    question: 'Quantas vezes você abre a geladeira por noite?',
+    cuts: [c('ep44', 'a', 0, {length: 8}), c('ep44', 'b', L('l4', -0.4), {length: 8})],
+  },
+  {
+    id: 'Ep45FoneEmbolado3D', timeline: EP45, dialogue: d45, shock: [],
+    question: 'Quanto tempo você leva pra desembolar o fone?',
+    cuts: [c('ep45', 'a', 0, {length: 8}), c('ep45', 'b', L('l4', -0.4), {length: 8})],
+  },
+  {
+    id: 'Ep46FilaMercado3D', timeline: EP46, dialogue: d46, shock: ['l3'],
+    question: 'Qual foi sua maior espera numa fila?',
+    cuts: [c('ep46', 'a', 0, {length: 8}), c('ep46', 'b', L('l4', -0.4), {length: 8})],
+  },
+  {
+    id: 'Ep47GuardaChuva3D', timeline: EP47, dialogue: d47, shock: [],
+    question: 'Você leva guarda-chuva ou arrisca?',
+    cuts: [c('ep47', 'a', 0, {length: 8}), c('ep47', 'b', L('l4', -0.4), {length: 8})],
   },
 ];
 

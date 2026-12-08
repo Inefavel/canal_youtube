@@ -118,7 +118,14 @@
     "render:ep37-3d": "npm run audio && remotion render Ep37Dieta3D out/ep37-dieta-3d.mp4",
     "render:ep38-3d": "npm run audio && remotion render Ep38Gps3D out/ep38-gps-3d.mp4",
     "render:ep39-3d": "npm run audio && remotion render Ep39Montagem3D out/ep39-montagem-3d.mp4",
-    "render:ep40-3d": "npm run audio && remotion render Ep40Retrospectiva3D out/ep40-retrospectiva-3d.mp4"
+    "render:ep40-3d": "npm run audio && remotion render Ep40Retrospectiva3D out/ep40-retrospectiva-3d.mp4",
+    "render:ep41-3d": "npm run audio && remotion render Ep41MeiaSumida3D out/ep41-meia-sumida-3d.mp4",
+    "render:ep42-3d": "npm run audio && remotion render Ep42ControlePerdido3D out/ep42-controle-perdido-3d.mp4",
+    "render:ep43-3d": "npm run audio && remotion render Ep43Elevador3D out/ep43-elevador-3d.mp4",
+    "render:ep44-3d": "npm run audio && remotion render Ep44Geladeira3D out/ep44-geladeira-3d.mp4",
+    "render:ep45-3d": "npm run audio && remotion render Ep45FoneEmbolado3D out/ep45-fone-embolado-3d.mp4",
+    "render:ep46-3d": "npm run audio && remotion render Ep46FilaMercado3D out/ep46-fila-mercado-3d.mp4",
+    "render:ep47-3d": "npm run audio && remotion render Ep47GuardaChuva3D out/ep47-guarda-chuva-3d.mp4"
   },
   "type": "module",
   "dependencies": {

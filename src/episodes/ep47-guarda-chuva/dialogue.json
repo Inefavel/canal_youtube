@@ -1,0 +1,76 @@
+{
+  "episode": "ep47",
+  "title": "O Guarda-Chuva",
+  "tail": 3.2,
+  "music": {
+    "id": "ep47-bg",
+    "bpm": 104,
+    "volume": 0.13
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "bolota",
+      "text": "Cinco dias carregando guarda-chuva. Nem uma gota!",
+      "start": 0.15
+    },
+    {
+      "id": "l2",
+      "speaker": "bolota",
+      "text": "Hoje não vai chover. Vou deixar em casa.",
+      "gap": 0.6
+    },
+    {
+      "id": "l3",
+      "speaker": "bolota",
+      "text": "...Tá de brincadeira.",
+      "gap": 1.4
+    },
+    {
+      "id": "l4",
+      "speaker": "palito",
+      "text": "Calma! Eu trouxe o seu!",
+      "gap": 0.6
+    },
+    {
+      "id": "l5",
+      "speaker": "bolota",
+      "text": "...Virou do avesso.",
+      "gap": 0.8
+    },
+    {
+      "id": "l6",
+      "speaker": "bolota",
+      "text": "...Eu odeio chuva.",
+      "gap": 0.9
+    }
+  ],
+  "sfx": [
+    {
+      "id": "s0",
+      "type": "whoosh",
+      "at": 0.0
+    },
+    {
+      "id": "s1",
+      "type": "buzz",
+      "line": "l3",
+      "edge": "start",
+      "offset": 0.1
+    },
+    {
+      "id": "s2",
+      "type": "whoosh",
+      "line": "l4",
+      "edge": "start",
+      "offset": 0.1
+    },
+    {
+      "id": "s3",
+      "type": "boing",
+      "line": "l5",
+      "edge": "start",
+      "offset": 0.1
+    }
+  ]
+}

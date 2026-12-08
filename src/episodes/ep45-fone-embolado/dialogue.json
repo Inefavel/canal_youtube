@@ -1,0 +1,76 @@
+{
+  "episode": "ep45",
+  "title": "O Fone Embolado",
+  "tail": 3.2,
+  "music": {
+    "id": "ep45-bg",
+    "bpm": 100,
+    "volume": 0.13
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "bolota",
+      "text": "Só vou ouvir uma musiquinha.",
+      "start": 0.15
+    },
+    {
+      "id": "l2",
+      "speaker": "bolota",
+      "text": "Um nó. Dois nós. Isso é nó de marinheiro!",
+      "gap": 0.5
+    },
+    {
+      "id": "l3",
+      "speaker": "bolota",
+      "text": "Sete minutos... Pronto! Desembolei!",
+      "gap": 1.6
+    },
+    {
+      "id": "l4",
+      "speaker": "palito",
+      "text": "Usa o meu! É sem fio!",
+      "gap": 0.5
+    },
+    {
+      "id": "l5",
+      "speaker": "bolota",
+      "text": "...Tá sem bateria.",
+      "gap": 0.8
+    },
+    {
+      "id": "l6",
+      "speaker": "bolota",
+      "text": "...Eu odeio fone de ouvido.",
+      "gap": 0.9
+    }
+  ],
+  "sfx": [
+    {
+      "id": "s0",
+      "type": "whoosh",
+      "at": 0.0
+    },
+    {
+      "id": "s1",
+      "type": "ding",
+      "line": "l3",
+      "edge": "end",
+      "offset": 0.1
+    },
+    {
+      "id": "s2",
+      "type": "pop",
+      "line": "l4",
+      "edge": "start",
+      "offset": 0.1
+    },
+    {
+      "id": "s3",
+      "type": "buzz",
+      "line": "l5",
+      "edge": "start",
+      "offset": 0.1
+    }
+  ]
+}

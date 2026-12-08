@@ -41,6 +41,13 @@ import {Episode35, TIMELINE as EP35} from './episodes/ep35-fila-pao/Episode35';
 import {Episode36, TIMELINE as EP36} from './episodes/ep36-videochamada/Episode36';
 import {Episode37, TIMELINE as EP37} from './episodes/ep37-dieta/Episode37';
 import {Episode38, TIMELINE as EP38} from './episodes/ep38-gps/Episode38';
+import {Episode41, TIMELINE as EP41} from './episodes/ep41-meia-sumida/Episode41';
+import {Episode42, TIMELINE as EP42} from './episodes/ep42-controle-perdido/Episode42';
+import {Episode43, TIMELINE as EP43} from './episodes/ep43-elevador/Episode43';
+import {Episode44, TIMELINE as EP44} from './episodes/ep44-geladeira/Episode44';
+import {Episode45, TIMELINE as EP45} from './episodes/ep45-fone-embolado/Episode45';
+import {Episode46, TIMELINE as EP46} from './episodes/ep46-fila-mercado/Episode46';
+import {Episode47, TIMELINE as EP47} from './episodes/ep47-guarda-chuva/Episode47';
 import {Episode39, TIMELINE as EP39} from './episodes/ep39-montagem/Episode39';
 import {Episode40, TIMELINE as EP40} from './episodes/ep40-retrospectiva/Episode40';
 import {BANNER, ChannelBanner} from './branding/ChannelBanner';
@@ -154,6 +161,13 @@ export const RemotionRoot: React.FC = () => (
     <Still id="Ep38Thumb" component={Episode38} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
     <Composition id="Ep39Montagem" component={Episode39} durationInFrames={EP39.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
     <Still id="Ep39Thumb" component={Episode39} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep47GuardaChuva" component={Episode47} durationInFrames={EP47.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep46FilaMercado" component={Episode46} durationInFrames={EP46.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep45FoneEmbolado" component={Episode45} durationInFrames={EP45.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep44Geladeira" component={Episode44} durationInFrames={EP44.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep43Elevador" component={Episode43} durationInFrames={EP43.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep42ControlePerdido" component={Episode42} durationInFrames={EP42.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+    <Composition id="Ep41MeiaSumida" component={Episode41} durationInFrames={EP41.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
     <Composition id="Ep40Retrospectiva" component={Episode40} durationInFrames={EP40.durationInFrames} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
     <Still id="Ep40Thumb" component={Episode40} defaultProps={{thumbnail: true}} width={VIDEO.width} height={VIDEO.height} />
     <Still id="ProfilePicture" component={ProfilePicture} width={PROFILE.width} height={PROFILE.height} />

@@ -1,0 +1,77 @@
+{
+  "episode": "ep44",
+  "title": "A Geladeira de Madrugada",
+  "tail": 3.2,
+  "music": {
+    "id": "ep44-bg",
+    "bpm": 88,
+    "volume": 0.13
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "bolota",
+      "text": "Só vou ver se apareceu alguma coisa.",
+      "start": 0.15
+    },
+    {
+      "id": "l2",
+      "speaker": "bolota",
+      "text": "Nada. Vou ver de novo.",
+      "gap": 0.8
+    },
+    {
+      "id": "l3",
+      "speaker": "bolota",
+      "text": "Terceira vez. Ainda nada novo.",
+      "gap": 1.2
+    },
+    {
+      "id": "l4",
+      "speaker": "palito",
+      "text": "Psiu! Tô guardando o pudim!",
+      "gap": 0.6
+    },
+    {
+      "id": "l5",
+      "speaker": "bolota",
+      "text": "Você MORA na geladeira?!",
+      "tts": "Você mora na geladeira?!",
+      "gap": 0.3
+    },
+    {
+      "id": "l6",
+      "speaker": "bolota",
+      "text": "...Eu odeio madrugada.",
+      "gap": 1.0
+    }
+  ],
+  "sfx": [
+    {
+      "id": "s0",
+      "type": "click",
+      "at": 0.0
+    },
+    {
+      "id": "s1",
+      "type": "click",
+      "line": "l2",
+      "edge": "end",
+      "offset": 0.1
+    },
+    {
+      "id": "s2",
+      "type": "ding",
+      "line": "l4",
+      "edge": "start",
+      "offset": 0.1
+    },
+    {
+      "id": "s3",
+      "type": "pop",
+      "line": "l6",
+      "edge": "end",
+      "offset": 0.1
+    }
+  ]
+}

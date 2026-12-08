@@ -1,0 +1,77 @@
+{
+  "episode": "ep41",
+  "title": "A Meia Sumida",
+  "tail": 3.2,
+  "music": {
+    "id": "ep41-bg",
+    "bpm": 96,
+    "volume": 0.13
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "bolota",
+      "text": "Só vou lavar rapidinho. Uma roupinha!",
+      "start": 0.15
+    },
+    {
+      "id": "l2",
+      "speaker": "bolota",
+      "text": "Pronto. Entraram seis meias...",
+      "gap": 1.6
+    },
+    {
+      "id": "l3",
+      "speaker": "bolota",
+      "text": "SAÍRAM TRÊS?!",
+      "tts": "Saíram três?!",
+      "gap": 0.3
+    },
+    {
+      "id": "l4",
+      "speaker": "palito",
+      "text": "Achei as outras! Tão quentinhas!",
+      "gap": 0.6
+    },
+    {
+      "id": "l5",
+      "speaker": "bolota",
+      "text": "Você tá usando como luva.",
+      "gap": 0.3
+    },
+    {
+      "id": "l6",
+      "speaker": "bolota",
+      "text": "...Eu odeio lavar roupa.",
+      "gap": 1.0
+    }
+  ],
+  "sfx": [
+    {
+      "id": "s0",
+      "type": "whoosh",
+      "at": 0.0
+    },
+    {
+      "id": "s1",
+      "type": "buzz",
+      "line": "l2",
+      "edge": "end",
+      "offset": 0.1
+    },
+    {
+      "id": "s2",
+      "type": "boing",
+      "line": "l4",
+      "edge": "start",
+      "offset": 0.1
+    },
+    {
+      "id": "s3",
+      "type": "pop",
+      "line": "l6",
+      "edge": "end",
+      "offset": 0.1
+    }
+  ]
+}

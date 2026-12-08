@@ -1,0 +1,83 @@
+{
+  "episode": "ep46",
+  "title": "A Fila do Mercado",
+  "tail": 3.2,
+  "music": {
+    "id": "ep46-bg",
+    "bpm": 96,
+    "volume": 0.13
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "bolota",
+      "text": "Essa fila tá andando rápido. Só dois na frente!",
+      "start": 0.15
+    },
+    {
+      "id": "l2",
+      "speaker": "bolota",
+      "text": "Troca de operador. Sem troco. Preço do chuchu...",
+      "gap": 0.6
+    },
+    {
+      "id": "l3",
+      "speaker": "bolota",
+      "text": "QUARENTA MINUTOS?!",
+      "tts": "Quarenta minutos?!",
+      "gap": 0.4
+    },
+    {
+      "id": "l4",
+      "speaker": "palito",
+      "text": "Vem pra cá! Esse caixa tá vazio!",
+      "gap": 0.6
+    },
+    {
+      "id": "l5",
+      "speaker": "bolota",
+      "text": "...Desde quando?",
+      "gap": 0.4
+    },
+    {
+      "id": "l6",
+      "speaker": "palito",
+      "text": "Desde que você chegou!",
+      "gap": 0.3
+    },
+    {
+      "id": "l7",
+      "speaker": "bolota",
+      "text": "...Eu odeio fila.",
+      "gap": 1.0
+    }
+  ],
+  "sfx": [
+    {
+      "id": "s0",
+      "type": "beep",
+      "at": 0.0
+    },
+    {
+      "id": "s1",
+      "type": "beep",
+      "line": "l2",
+      "edge": "end",
+      "offset": 0.1
+    },
+    {
+      "id": "s2",
+      "type": "ding",
+      "line": "l4",
+      "edge": "start",
+      "offset": 0.1
+    },
+    {
+      "id": "s3",
+      "type": "pop",
+      "line": "l7",
+      "edge": "end",
+      "offset": 0.1
+    }
+  ]
+}

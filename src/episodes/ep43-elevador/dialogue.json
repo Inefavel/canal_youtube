@@ -1,0 +1,77 @@
+{
+  "episode": "ep43",
+  "title": "O Elevador",
+  "tail": 3.2,
+  "music": {
+    "id": "ep43-bg",
+    "bpm": 104,
+    "volume": 0.13
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "bolota",
+      "text": "Só vou apertar e já desço.",
+      "start": 0.15
+    },
+    {
+      "id": "l2",
+      "speaker": "bolota",
+      "text": "Térreo, quinto, décimo... SUBINDO?!",
+      "tts": "Térreo, quinto, décimo... Subindo?!",
+      "gap": 0.5
+    },
+    {
+      "id": "l3",
+      "speaker": "bolota",
+      "text": "Quatro minutos! Vou de escada!",
+      "gap": 0.4
+    },
+    {
+      "id": "l4",
+      "speaker": "palito",
+      "text": "Ué, você veio correndo?",
+      "gap": 1.4
+    },
+    {
+      "id": "l5",
+      "speaker": "palito",
+      "text": "O elevador chegou agorinha!",
+      "gap": 0.3
+    },
+    {
+      "id": "l6",
+      "speaker": "bolota",
+      "text": "...Eu odeio elevador.",
+      "gap": 1.0
+    }
+  ],
+  "sfx": [
+    {
+      "id": "s0",
+      "type": "click",
+      "at": 0.0
+    },
+    {
+      "id": "s1",
+      "type": "whoosh",
+      "line": "l3",
+      "edge": "end",
+      "offset": 0.1
+    },
+    {
+      "id": "s2",
+      "type": "ding",
+      "line": "l4",
+      "edge": "start",
+      "offset": 0.1
+    },
+    {
+      "id": "s3",
+      "type": "pop",
+      "line": "l6",
+      "edge": "end",
+      "offset": 0.1
+    }
+  ]
+}
